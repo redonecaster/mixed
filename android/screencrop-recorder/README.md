@@ -7,3 +7,6 @@ This is an early full-screen MediaProjection prototype. It requests Android's sy
 
 ## Build
 Open this folder in Android Studio or run `gradle assembleDebug` with Android SDK 35 installed. The GitHub Actions workflow builds a debug APK and publishes it as an artifact.
+
+
+Build workflow: `.github/workflows/build-screencrop-apk.yml` runs on changes to this app branch and uploads a debug APK artifact when the build succeeds.
